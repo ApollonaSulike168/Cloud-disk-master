@@ -1,0 +1,86 @@
+/* Сброс стилей и базовые настройки */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #2c3e50; /* Темно-синий цвет текста */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+  transition: color 0.25s ease;
+}
+
+body {
+  background-color: #f8f9fa; /* Светлый фон */
+  min-height: 100vh;
+  
+  /* Центрируем по горизонтали */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  
+  /* Отступ сверху */
+  padding-top: 40px;
+  
+  /* Убираем боковые отступы */
+  padding-left: 0;
+  padding-right: 0;
+  
+  margin: 0;
+}
+
+/* Контейнер React-приложения */
+#root {
+  width: 100%;
+}
+
+/* Главный контейнер приложения */
+.app {
+  width: 100%;
+  max-width: 1140px; /* фиксированная максимальная ширина */
+  margin: 0 auto; /* Центрирование по горизонтали */
+  
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+  padding: 40px;
+  
+  box-sizing: border-box;
+  
+  /* Чтобы текст можно было выделять */
+  user-select: text;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Контейнер контента */
+.wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .app {
+    padding: 30px 25px;
+    max-width: 95%;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 20px 20px;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 15px 15px;
+  }
+}

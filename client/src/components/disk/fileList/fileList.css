@@ -1,0 +1,69 @@
+/* Контейнер списка файлов */
+.filelist {
+  margin: 20px 0;
+  width: 100%;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  user-select: text;
+}
+
+/* Заголовок таблицы - сетка с колонками */
+.filelist__header {
+  display: grid;
+  grid-template-columns: 1fr 4fr repeat(4, 1fr);
+  padding: 12px 20px;
+  border-bottom: 2px solid #d1d5db;
+  font-weight: 700;
+  font-size: 16px;
+  color: #2c3e50;
+  background-color: #f4f6f8;
+  user-select: none;
+}
+
+/* Название файла */
+.filelist__name {
+  grid-column-start: 2;
+  align-self: center;
+}
+
+/* Дата */
+.filelist__date {
+  grid-column-start: 5;
+  justify-self: center;
+  align-self: center;
+  color: #566885;
+}
+
+/* Размер */
+.filelist__size {
+  grid-column-start: 6;
+  justify-self: center;
+  align-self: center;
+  color: #566885;
+}
+
+/* Плиточный вид - flex, с отступами */
+.fileplate {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 20px 0;
+  justify-content: flex-start;
+}
+
+/* Анимация появления файлов */
+.file-enter-active {
+  animation: file-enter 500ms forwards;
+}
+
+@keyframes file-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(-50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

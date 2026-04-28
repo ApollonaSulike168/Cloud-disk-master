@@ -1,0 +1,7 @@
+{
+  "serverPort" : 5000,
+  "dbUrl": "mongodb+srv://supersamat2004:supersamat2004@cloud.mw1r3ry.mongodb.net/?retryWrites=true&w=majority&appName=cloud",
+  "secretKey": "mern-secket-key",
+  "filePath": "C:\\Users\\Sulayman\\Documents\\проект для практики\\MERN-cloud-disk-master\\server\\files",
+  "staticPath": "C:\\Users\\Sulayman\\Documents\\проект для практики\\MERN-cloud-disk-master\\server\\static"
+}
